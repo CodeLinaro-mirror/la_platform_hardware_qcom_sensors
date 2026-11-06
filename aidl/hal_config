@@ -7,9 +7,9 @@
 # is 0.1 degree/bit.
 #
 # For example, if we set roll, pitch, and yaw
-# to 180, 0, and 90 respectively, multiplying by
-# 10 will result in 1800, 0000, and 0900.
-imu_sensor_euler_angles = [1800,0000,0900]
+# to 0, 0, and 270 respectively, multiplying by
+# 10 will result in 0000, 0000, and 2700.
+imu_sensor_euler_angles = [0000,0000,2700]
 ################################################
 # DEBUG LEVELS: 0 - none, 1 - Error, 2 - Warning, 3 - Info
 #               4 - Debug
